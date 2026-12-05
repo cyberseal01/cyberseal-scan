@@ -39,7 +39,7 @@ def _fixes(header: str, value: str) -> dict:
         "nginx": f'add_header {header} "{value}" always;',
         "apache": f'Header always set {header} "{value}"',
         "iis": f'<add name="{header}" value="{value}" />  (inside <customHeaders>)',
-        "nextjs": f"{{ key: '{header}', value: '{value}' }}  (in next.config.js headers())",
+                "nextjs": f'{{ key: "{header}", value: "{value}" }}  (in next.config.js headers())',
     }
 
 
